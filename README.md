@@ -243,6 +243,11 @@ truthguard/
 
 Scripts are agent-agnostic: read JSON from stdin, output JSON to stdout. Hook configs handle the mapping.
 
+## Articles
+
+- [Why Coding Agents Lie About 'Done' - and How to Verify Them](https://futurecraft.pro/blog/truthguard-ai-agents-lie/): Why coding agents claim work is done when it is not, and how TruthGuard checks it.
+- In Russian: [Почему AI-агенты врут о готовой работе и как это проверить](https://futurecraft.pro/ru/blog/truthguard-ai-agents-lie/)
+
 ## License
 
 [Business Source License 1.1](LICENSE) - free for all use except building competing AI verification products. Converts to MIT on 2030-03-08.
